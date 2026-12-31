@@ -1,3 +1,7 @@
+# SecurePass
+
+A selfmade logic based on React+Vite+tailwindCss to generate random passwords
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
